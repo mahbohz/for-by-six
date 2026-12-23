@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <rect width="1000" height="1000" fill="#ffc400"/>
+  <defs>
+    <path id="f" d="M0 12H118V106H0Z M0 0h19v12H0Z M33 0h19v12H33Z M66 0h19v12H66Z M99 0h19v12H99Z M0 106h19v12H0Z M33 106h19v12H33Z M66 106h19v12H66Z M99 106h19v12H99Z"/>
+  </defs>
+  <g fill="#111110">
+    <use href="#f" x="277" y="147"/>
+    <use href="#f" x="147" y="277"/>
+    <use href="#f" x="277" y="277"/>
+    <use href="#f" x="407" y="277"/>
+    <use href="#f" x="537" y="277"/>
+    <use href="#f" x="277" y="407"/>
+  </g>
+  <g fill="none" stroke="#111110" stroke-width="5">
+    <circle cx="685" cy="723" r="62"/>
+    <path d="M751 660L622 870H760"/>
+    <path d="M872 660V870M872 660L782 830H910"/>
+  </g>
+</svg>
